@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "BVLA Gemstone Grid View",
+  "version": "1.0",
+  "description": "Transforms the BVLA gemstone list into a 5-column grid with images",
+  "content_scripts": [
+    {
+      "matches": ["https://www.bvla.com/gemstones/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ]
+}

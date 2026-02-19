@@ -1,0 +1,123 @@
+/* Grid container */
+.gemstone-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px 0;
+  max-width: 100%;
+}
+
+/* Grid item */
+.gemstone-grid-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/* Button wrapper - maintains form functionality */
+.gemstone-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #ddd;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  font-family: inherit;
+}
+
+.gemstone-button:hover {
+  border-color: #000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Gemstone image */
+.gemstone-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* Gemstone name */
+.gemstone-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.4;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+  .gemstone-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .gemstone-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+
+  .gemstone-button {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gemstone-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .gemstone-button {
+    padding: 10px;
+  }
+
+  .gemstone-name {
+    font-size: 12px;
+    min-height: 35px;
+  }
+}
+
+@media (max-width: 400px) {
+  .gemstone-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hide the original gemstone shape icon */
+.gemstone_shape {
+  display: none !important;
+}
+
+/* Override any conflicting styles from the original page */
+.gemstone-grid .gemstone-button {
+  all: unset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #ddd;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  box-sizing: border-box;
+}
